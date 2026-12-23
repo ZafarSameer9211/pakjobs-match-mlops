@@ -1,0 +1,34 @@
+{"id": "G01", "job_description": "Hiring a developer with Python, SQL and Git.", "candidate_skills": ["python", "sql", "git"], "expected_label": "match", "expected_matched": ["python", "sql", "git"]}
+{"id": "G02", "job_description": "Junior web role: HTML, CSS, JavaScript.", "candidate_skills": ["html", "css", "javascript"], "expected_label": "match", "expected_matched": ["html", "css", "javascript"]}
+{"id": "G03", "job_description": "Java developer needed. SQL required.", "candidate_skills": ["excel"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G04", "job_description": "Data analyst: Excel, Power BI, SQL.", "candidate_skills": ["excel", "power bi"], "expected_label": "match", "expected_matched": ["excel", "power bi"]}
+{"id": "G05", "job_description": "DevOps intern: Docker, Kubernetes, AWS.", "candidate_skills": ["html", "css"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G06", "job_description": "Backend engineer: Python, FastAPI, Docker.", "candidate_skills": ["python", "fastapi"], "expected_label": "match", "expected_matched": ["python", "fastapi"]}
+{"id": "G07", "job_description": "Frontend: React, TypeScript, CSS.", "candidate_skills": ["python"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G08", "job_description": "We need JS and ReactJS experience.", "candidate_skills": ["javascript", "react"], "expected_label": "match", "expected_matched": ["javascript", "react"]}
+{"id": "G09", "job_description": "Looking for NodeJS and Postgres skills.", "candidate_skills": ["node.js", "sql"], "expected_label": "match", "expected_matched": ["node.js", "sql"]}
+{"id": "G10", "job_description": "ML trainee with Python3 knowledge.", "candidate_skills": ["machine learning", "python"], "expected_label": "match", "expected_matched": ["machine learning", "python"]}
+{"id": "G11", "job_description": "Cloud role: Amazon Web Services and K8s.", "candidate_skills": ["aws", "kubernetes"], "expected_label": "match", "expected_matched": ["aws", "kubernetes"]}
+{"id": "G12", "job_description": "Office assistant: MS Excel and communication skills.", "candidate_skills": ["excel", "communication"], "expected_label": "match", "expected_matched": ["excel", "communication"]}
+{"id": "G13", "job_description": "Embedded intern: CPP and GitHub.", "candidate_skills": ["c++", "git"], "expected_label": "match", "expected_matched": ["c++", "git"]}
+{"id": "G14", "job_description": "Python developer. Django preferred.", "candidate_skills": ["py", "django"], "expected_label": "match", "expected_matched": ["python", "django"]}
+{"id": "G15", "job_description": "Reporting officer: PowerBI and MySQL.", "candidate_skills": ["power bi", "sql"], "expected_label": "match", "expected_matched": ["power bi", "sql"]}
+{"id": "G16", "job_description": "Full stack: React, Node.js, SQL, Git.", "candidate_skills": ["react", "git", "sql"], "expected_label": "match", "expected_matched": ["react", "git", "sql"]}
+{"id": "G17", "job_description": "Full stack: React, Node.js, SQL, Git.", "candidate_skills": ["git"], "expected_label": "no_match", "expected_matched": ["git"]}
+{"id": "G18", "job_description": "Python, AWS, Docker and Kubernetes engineer.", "candidate_skills": ["python"], "expected_label": "no_match", "expected_matched": ["python"]}
+{"id": "G19", "job_description": "JavaScript engineer.", "candidate_skills": ["java"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G20", "job_description": "Java engineer.", "candidate_skills": ["javascript"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G21", "job_description": "Graphic designer with Photoshop.", "candidate_skills": ["python", "sql"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G22", "job_description": "Sales executive, field visits.", "candidate_skills": ["communication"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G23", "job_description": "Django developer with Python and HTML.", "candidate_skills": ["django", "python"], "expected_label": "match", "expected_matched": ["django", "python"]}
+{"id": "G24", "job_description": "Support engineer: SQL and communication.", "candidate_skills": ["sql"], "expected_label": "match", "expected_matched": ["sql"]}
+{"id": "G25", "job_description": "QA intern: Git, SQL, Python, Java.", "candidate_skills": ["excel", "git"], "expected_label": "no_match", "expected_matched": ["git"]}
+{"id": "G26", "job_description": "API developer: Fast API, Python.", "candidate_skills": ["fastapi", "python"], "expected_label": "match", "expected_matched": ["fastapi", "python"]}
+{"id": "G27", "job_description": "Platform engineer: containerization and k8s.", "candidate_skills": ["docker", "kubernetes"], "expected_label": "match", "expected_matched": ["docker", "kubernetes"]}
+{"id": "G28", "job_description": "Teacher for mathematics classes.", "candidate_skills": ["excel"], "expected_label": "no_match", "expected_matched": []}
+{"id": "G29", "job_description": "Python required. No Java needed.", "candidate_skills": ["python"], "expected_label": "match", "expected_matched": ["python"]}
+{"id": "G30", "job_description": "We use Java, but this role needs only Excel.", "candidate_skills": ["excel"], "expected_label": "match", "expected_matched": ["excel"]}
+{"id": "G31", "job_description": "Analyst: spreadsheets, SQL, Power BI.", "candidate_skills": ["excel", "sql"], "expected_label": "match", "expected_matched": ["excel", "sql"]}
+{"id": "G32", "job_description": "Web intern: HTML5, CSS3, ES6.", "candidate_skills": ["html", "css", "javascript"], "expected_label": "match", "expected_matched": ["html", "css", "javascript"]}
+{"id": "G33", "job_description": "No Java or SQL needed, this post is Excel only.", "candidate_skills": ["excel"], "expected_label": "match", "expected_matched": ["excel"]}
+{"id": "G34", "job_description": "Build web pages using hypertext markup and style sheets.", "candidate_skills": ["html", "css"], "expected_label": "match", "expected_matched": ["html", "css"]}

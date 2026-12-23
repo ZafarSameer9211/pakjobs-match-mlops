@@ -1,0 +1,22 @@
+{
+ "python": ["py", "python3"],
+ "sql": ["mysql", "postgresql", "postgres"],
+ "javascript": ["js", "es6"],
+ "typescript": ["ts"],
+ "react": ["reactjs", "react.js"],
+ "node.js": ["nodejs", "node js"],
+ "java": [],
+ "c++": ["cpp"],
+ "html": ["html5"],
+ "css": ["css3"],
+ "git": ["github", "gitlab"],
+ "docker": ["containerisation", "containerization"],
+ "kubernetes": ["k8s"],
+ "aws": ["amazon web services"],
+ "fastapi": ["fast api"],
+ "django": [],
+ "machine learning": ["ml"],
+ "excel": ["ms excel", "spreadsheets"],
+ "power bi": ["powerbi"],
+ "communication": ["communication skills"]
+}
