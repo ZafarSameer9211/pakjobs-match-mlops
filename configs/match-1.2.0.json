@@ -1,0 +1,1 @@
+{"version": "1.2.0", "description": "Faulty candidate: threshold set to zero (used for the gate and rollback drill)", "use_aliases": true, "threshold": 0.0}
