@@ -1,0 +1,45 @@
+$ python -m mlops.evaluate 1.2.0
+{
+  "version": "1.2.0",
+  "compared_with": "1.1.0",
+  "metrics": {
+    "accuracy": 0.7353,
+    "skill_f1": 0.9792,
+    "cases": 34
+  },
+  "passed": false,
+  "reasons": [
+    "accuracy 0.735 is below threshold 0.9",
+    "accuracy 0.735 regresses from live 1.1.0 (0.941)"
+  ],
+  "failed_cases": [
+    "G03",
+    "G05",
+    "G07",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G25",
+    "G34"
+  ]
+}
+GATE: BLOCKED
+(exit code 1)
+$ python -m mlops.release promote 1.2.0
+BLOCKED 1.2.0: accuracy 0.735 is below threshold 0.9; accuracy 0.735 regresses from live 1.1.0 (0.941)
+(exit code 1)
+$ python -m mlops.release status
+{
+  "current": "1.1.0",
+  "previous": "1.0.0",
+  "history": [
+    {
+      "time": "2026-12-23T10:15:17+00:00",
+      "action": "promote",
+      "from": "1.0.0",
+      "to": "1.1.0"
+    }
+  ]
+}
+(exit code 0)

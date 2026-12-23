@@ -1,0 +1,21 @@
+$ python -m mlops.evaluate 1.1.0
+{
+  "version": "1.1.0",
+  "compared_with": "1.0.0",
+  "metrics": {
+    "accuracy": 0.9412,
+    "skill_f1": 0.9792,
+    "cases": 34
+  },
+  "passed": true,
+  "reasons": [],
+  "failed_cases": [
+    "G33",
+    "G34"
+  ]
+}
+GATE: PASS
+(exit code 0)
+$ python -m mlops.release promote 1.1.0
+LIVE: 1.1.0
+(exit code 0)

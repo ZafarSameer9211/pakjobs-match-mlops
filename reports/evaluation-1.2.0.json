@@ -1,0 +1,25 @@
+{
+  "version": "1.2.0",
+  "compared_with": "1.1.0",
+  "metrics": {
+    "accuracy": 0.7353,
+    "skill_f1": 0.9792,
+    "cases": 34
+  },
+  "passed": false,
+  "reasons": [
+    "accuracy 0.735 is below threshold 0.9",
+    "accuracy 0.735 regresses from live 1.1.0 (0.941)"
+  ],
+  "failed_cases": [
+    "G03",
+    "G05",
+    "G07",
+    "G17",
+    "G18",
+    "G19",
+    "G20",
+    "G25",
+    "G34"
+  ]
+}

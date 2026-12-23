@@ -5,3 +5,4 @@ __pycache__/
 logs/
 mlflow.db
 mlartifacts/
+reports/demo-*

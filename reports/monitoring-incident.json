@@ -1,0 +1,14 @@
+{
+  "requests": 40,
+  "error_rate": 0.0,
+  "server_error_rate": 0.0,
+  "p95_latency_ms": 1.16,
+  "match_rate": 0.9,
+  "psi": 0.0036,
+  "model_versions": [
+    "1.2.0"
+  ],
+  "alerts": [
+    "ALERT match_rate: 0.9 > 0.8"
+  ]
+}
